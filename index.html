@@ -84,6 +84,30 @@ body{font-family:'Inter',sans-serif;color:var(--text);background:var(--bg);font-
 .inc-title{font-size:13px;font-weight:600;color:var(--navy);margin-bottom:2px}
 .inc-desc{font-size:12px;color:var(--text-mid);line-height:1.5}
 
+/* ── OFFERS ── */
+.offers-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:8px;border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.offer-tier{padding:24px 20px;border-right:1px solid var(--border);position:relative}
+.offer-tier:last-child{border-right:none}
+.offer-tier.featured{background:var(--navy)}
+.offer-num{font-family:"DM Serif Display",serif;font-size:11px;font-weight:400;color:var(--text-lt);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:12px}
+.offer-tier.featured .offer-num{color:rgba(255,255,255,0.4)}
+.offer-name{font-size:14px;font-weight:600;color:var(--navy);margin-bottom:6px}
+.offer-tier.featured .offer-name{color:#fff}
+.offer-price{font-family:"DM Serif Display",serif;font-size:22px;color:var(--accent);margin-bottom:8px}
+.offer-tier.featured .offer-price{color:rgba(255,255,255,0.8)}
+.offer-timeline{font-size:11px;color:var(--text-lt);margin-bottom:12px;font-style:italic}
+.offer-tier.featured .offer-timeline{color:rgba(255,255,255,0.35)}
+.offer-items{list-style:none}
+.offer-items li{font-size:12px;color:var(--text-mid);padding:3px 0;display:flex;gap:6px;align-items:flex-start}
+.offer-tier.featured .offer-items li{color:rgba(255,255,255,0.6)}
+.offer-items li::before{content:"—";color:var(--accent);font-weight:600;min-width:10px}
+.offer-tier.featured .offer-items li::before{color:rgba(255,255,255,0.3)}
+.offer-arrow{display:flex;align-items:center;justify-content:center;color:var(--text-lt);font-size:18px;padding-top:40px}
+.offer-note{margin-top:16px;padding:14px 18px;background:var(--gold-lt);border:1px solid rgba(201,146,58,0.2);border-radius:8px;font-size:13px;color:var(--text-mid);line-height:1.6}
+.offer-note strong{color:var(--navy)}
+@media(max-width:900px){.offers-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.offers-grid{grid-template-columns:1fr}}
+
 /* ── CREDIBILITY ── */
 .credibility-block{background:var(--navy);border-radius:12px;padding:36px;margin-top:8px;position:relative;overflow:hidden}
 .credibility-block::before{content:'"';font-family:'DM Serif Display',serif;font-size:160px;color:rgba(255,255,255,0.04);position:absolute;top:-16px;left:18px;line-height:1}
@@ -157,7 +181,7 @@ body{font-family:'Inter',sans-serif;color:var(--text);background:var(--bg);font-
     <div class="hero-content">
       <p class="hero-eyebrow">Sales infrastructure for agencies</p>
       <h1 class="hero-title">I build the system<br>that runs your pipeline<br><em>so you don't have to.</em></h1>
-      <p class="hero-sub">CRM setup, outbound sequences, SDR workflows, and reporting — built for marketing agencies still depending on referrals and founder-led sales.</p>
+      <p class="hero-sub">CRM setup, outbound sequences, SDR workflows, and reporting — built for marketing agencies ready to move past referral-dependent sales. Start with an audit, a single module, or the full system.</p>
       <div class="hero-ctas">
         <a href="https://calendly.com/shankar-skarnis" class="btn-primary">Book a discovery call →</a>
         <a href="mailto:shankar@skarnis.com" class="btn-secondary">Email me directly</a>
@@ -180,9 +204,9 @@ body{font-family:'Inter',sans-serif;color:var(--text);background:var(--bg);font-
         </div>
       </div>
       <div class="hero-stat-card">
-        <div class="hero-stat-card-label">Investment</div>
-        <div class="hero-stat-card-val">$3,000 – $5,000</div>
-        <div class="hero-stat-card-sub">One-time setup · Management available from $2,500/mo</div>
+        <div class="hero-stat-card-label">How we start</div>
+        <div class="hero-stat-card-val">4 options</div>
+        <div class="hero-stat-card-sub">Audit → Module → Full Setup → Management</div>
       </div>
     </div>
   </div>
@@ -209,8 +233,8 @@ body{font-family:'Inter',sans-serif;color:var(--text);background:var(--bg);font-
         <div class="fit-card-text">There's a tool. Deals still live in your inbox and memory. Follow-up falls through regularly.</div>
       </div>
       <div class="fit-card">
-        <div class="fit-card-title">$5K–$50K MRR stage</div>
-        <div class="fit-card-text">Big enough that this matters. Small enough that nobody's built it yet.</div>
+        <div class="fit-card-title">$15K–$50K MRR stage</div>
+        <div class="fit-card-text">Enough revenue that the pipeline problem is real and painful — not so big that a full sales team is already in place.</div>
       </div>
     </div>
   </div>
@@ -221,7 +245,7 @@ body{font-family:'Inter',sans-serif;color:var(--text);background:var(--bg);font-
   <div class="page">
     <p class="eyebrow">What I build</p>
     <h2 class="section-title">Everything that needs to exist, built and handed over.</h2>
-    <p class="section-lead">A complete sales infrastructure build — the systems and documentation that make client acquisition predictable instead of accidental.</p>
+    <p class="section-lead">The full Sales Infrastructure Setup covers every component your agency needs to run a structured sales operation — documented, trained, and fully handed over to you.</p>
 
     <div class="includes-grid">
       <div class="inc-item">
@@ -280,6 +304,79 @@ body{font-family:'Inter',sans-serif;color:var(--text);background:var(--bg);font-
         <div class="proc-title">Support</div>
         <div class="proc-desc">30 days — async support as you get fully operational</div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO START -->
+<section class="section" id="how-to-start">
+  <div class="page">
+    <p class="eyebrow">How to start</p>
+    <h2 class="section-title">Start where it makes sense.<br>Build from there.</h2>
+    <p class="section-lead">Not every agency needs the full system on day one. Every engagement starts with a conversation — then we choose the right starting point together.</p>
+
+    <div class="offers-grid">
+
+      <div class="offer-tier">
+        <div class="offer-num">Entry</div>
+        <div class="offer-name">Sales Audit</div>
+        <div class="offer-timeline">Delivered in 5 business days</div>
+        <ul class="offer-items">
+          <li>Full pipeline leak diagnosis</li>
+          <li>CRM and follow-up review</li>
+          <li>Old-lead recovery plan</li>
+          <li>Outbound gap analysis</li>
+          <li>30-min implementation call</li>
+          <li>Credited toward setup fee</li>
+        </ul>
+      </div>
+
+      <div class="offer-tier">
+        <div class="offer-num">Starter</div>
+        <div class="offer-name">Single Module</div>
+        <div class="offer-timeline">Built in 1 week</div>
+        <ul class="offer-items">
+          <li>One outbound channel built</li>
+          <li>LinkedIn outreach system</li>
+          <li>Cold email system</li>
+          <li>SDR cold call setup</li>
+          <li>Fully documented + handed over</li>
+          <li>Credited toward full setup</li>
+        </ul>
+      </div>
+
+      <div class="offer-tier featured">
+        <div class="offer-num">Full build</div>
+        <div class="offer-name">Infrastructure Setup</div>
+        <div class="offer-timeline">Delivered in 4 weeks</div>
+        <ul class="offer-items">
+          <li>CRM setup and pipeline</li>
+          <li>All outbound sequences</li>
+          <li>SDR workflow + SOPs</li>
+          <li>KPI dashboard</li>
+          <li>Follow-up framework</li>
+          <li>Training + 30-day support</li>
+        </ul>
+      </div>
+
+      <div class="offer-tier">
+        <div class="offer-num">Ongoing</div>
+        <div class="offer-name">Management Retainer</div>
+        <div class="offer-timeline">Month-to-month after setup</div>
+        <ul class="offer-items">
+          <li>Full outbound execution</li>
+          <li>Pipeline management</li>
+          <li>SDR oversight</li>
+          <li>Weekly reporting</li>
+          <li>Monthly strategy review</li>
+          <li>System optimisation</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="offer-note">
+      <strong>How most engagements run:</strong> We start with the audit or a single module so you see results before committing to the full system. Most clients move to the full setup within 30 days, then bring me in to manage it on retainer. The audit and module both credit toward the full setup — nothing is wasted. Investment for each engagement is confirmed on your discovery call based on your current setup and scope.
     </div>
   </div>
 </section>
